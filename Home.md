@@ -1,3 +1,5 @@
-Welcome to the episciences-doc wiki
+Welcome to the wiki pages of the plateforme [Episciences.org](https://www.episciences.org/).
 
-[EpiSHS](EpiSHS)
+There is currently only one wiki available:
+
+* [EpiSHS-comittee](EpiSHS)
