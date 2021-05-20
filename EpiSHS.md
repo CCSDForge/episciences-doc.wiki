@@ -1,1 +1,1 @@
-Bienvenue sur le wiki de l'[épicomité SHS](https://www.episciences.org/page/shs) de la plateforme [Épisciences.org](https://www.episciences.org/) ! (english [here](EpiSHS-en))
+Bienvenue sur le wiki de l'[épicomité SHS](https://www.episciences.org/page/shs) de la plateforme [Épisciences.org](https://www.episciences.org/) ! _(english [here](EpiSHS-en))_
