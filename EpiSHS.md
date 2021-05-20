@@ -1,1 +1,1 @@
-Test.
+Bienvenue sur le wiki de l'épicomité SHS de la plateforme Épisciences ! 
