@@ -17,5 +17,5 @@ Les revues candidates sont dans un premier temps soumises à l'expertise du comi
 Pour soumettre un projet d'épirevue, il suffit de télécharger le formulaire de candidature, disponible à cette adresse //lien//  de le compléter et de le renvoyer à l'adresse suivante : contact@episciences.org //lien//. Si votre projet de revue relève des sciences humaines et sociales, veuillez indiquer explicitement dans votre message d'envoi que votre candidature s'adresse au comité ÉpiSHS.
  
 Éligibilité :
-·      Tout.e chercheur.e, quel que soit son statut professionnel, peut soumettre un projet d'épirevue ;
-·      Les critères de sélection ne concernent que la qualité du projet présenté, tel que précisé dans le dossier de candidature.
+* Tout.e chercheur.e, quel que soit son statut professionnel, peut soumettre un projet d'épirevue ;
+* Les critères de sélection ne concernent que la qualité du projet présenté, tel que précisé dans le dossier de candidature.
