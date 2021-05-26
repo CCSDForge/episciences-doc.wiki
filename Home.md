@@ -1,4 +1,6 @@
-![image](./pictures/episcience.png#center)
+<p align="center">
+  <img src="./pictures/episcience.png">
+</p>
 
 Welcome to the wiki pages of the plateforme [Episciences.org](https://www.episciences.org/).
 
