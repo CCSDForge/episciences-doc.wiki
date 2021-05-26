@@ -2,8 +2,6 @@
   <img src="./pictures/epishs.png" width="20%" height="20%">
 </p>
 
-_(english below)_
-
 Bienvenue sur le wiki du [comité épiSHS](https://www.episciences.org/page/shs) de la plateforme [Épisciences.org](https://www.episciences.org/) ! 
 
 Vous pouvez retrouver ici différents documents relatifs à la création d'épirevues :
@@ -12,4 +10,9 @@ Vous pouvez retrouver ici différents documents relatifs à la création d'épir
 * la [liste des épirevues en SHS](EpiSHS_Liste-des-epirevues-SHS) [TO-DO] existantes à ce jour.
 
 ***
-Welcome on the [epiSSH-comittee](https://www.episciences.org/page/shs)'s wiki of [Episciences.org](https://www.episciences.org/) plateform! 
+Welcome on the [epiSSH-comittee](https://www.episciences.org/page/shs)'s wiki of [Episciences.org](https://www.episciences.org/) plateform!
+
+You'll find in this wiki several documents to help you understand and submit overlay journals :
+* our [call for journals](EpiSHS_Appel-a-revue), which is still in French ;
+* our [guidelines](EpiSHS_Recommandation-pour-la-soumission-d'une-nouvelle-candidature) [TO-DO] for submitting your project (still in French) ;
+* a [list of Human Sciences overlay journals](EpiSHS_Liste-des-epirevues-SHS) [TO-DO].
