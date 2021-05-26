@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./pictures/epishs.png" width="75%" height="75%">
+  <img src="./pictures/epishs.png" width="50%" height="50%">
 </p>
 
 La plateforme [Épisciences](https://www.episciences.org/) est ouverte aux candidatures de revues en Lettres, Langues et Sciences humaines et sociales qui souhaiteraient y proposer une publication au format épirevues. Vous pouvez intégrer la plateforme si vous créez une revue ou si vous souhaitez migrer une revue existante vers [un fonctionnement en Open Access](https://scienceouverte.couperin.org/la-voie-verte-2/) (voie verte, sans frais de publication).
