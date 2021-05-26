@@ -4,11 +4,11 @@
 
 La plateforme [Épisciences](https://www.episciences.org/) est ouverte aux candidatures de revues en Lettres, Langues et Sciences humaines et sociales qui souhaiteraient y proposer une publication au format épirevues. Vous pouvez intégrer la plateforme si vous créez une revue ou si vous souhaitez migrer une revue existante vers [un fonctionnement en Open Access](https://scienceouverte.couperin.org/la-voie-verte-2/) (voie verte, sans frais de publication).
 
+Le comité épiSHS peut répondre à vos questions lors de la conception de votre projet d'épirevue en SHS.
+
 <p align="center">
   <img src="./pictures/OAlogo.png" width="30%" height="30%">
 </p>
-
-Le comité épiSHS peut répondre à vos questions lors de la conception de votre projet d'épirevue en SHS.
    
 ### Qu'est-ce qu'une épirevue ?
 Une épirevue (_overlay journal_ en anglais) est une revue dont le processus éditorial s'appuie sur le dépôt préalable du texte intégral des articles par leurs auteurs.rices dans une archive ouverte publique (type [HAL](https://hal.archives-ouvertes.fr/) ou [ArXiV](https://hal.archives-ouvertes.fr/)). La plateforme Épisciences offre une interface d’évaluation (_review_) et de révision (_copyedit_) permettant de travailler des versions successives des articles déposés par leurs auteurs.rices, jusqu'à ce que ces articles aient atteint, de l'avis du comité éditorial de la revue à laquelle ils ont été soumis, un point de maturité éditoriale qui rend possible leur intégration à la revue en propre. L'interface Épisciences propose alors un espace en ligne permettant de composer, à partir des versions finales des articles (évalués, révisés et déposés en archive ouverte), un numéro complet de revue.
