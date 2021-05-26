@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./pictures/epiSHS.png">
+</p>
+
 _(english below)_
 
 Bienvenue sur le wiki du [comité épiSHS](https://www.episciences.org/page/shs) de la plateforme [Épisciences.org](https://www.episciences.org/) ! 
