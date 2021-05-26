@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./pictures/epishs.png">
+  <img src="./pictures/epishs.png" width="75%" height="75%">
 </p>
 
 _(english below)_
