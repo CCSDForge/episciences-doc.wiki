@@ -48,6 +48,6 @@ Harris Emma et Pelle Issakson, « Infographic: How to use Open Access repositori
 
 Dedieu Laurence, _Rédiger et publier un data paper dans une revue scientifique_, CIRAD.
 
-_##### _En anglais
+##### _En anglais_
 
 « Data publishing », dans _Wikipedia_ , 30 novembre 2020 (en ligne : [https://en.wikipedia.org/w/index.php?title=Data_publishing&oldid=991502771](https://en.wikipedia.org/w/index.php?title=Data_publishing&oldid=991502771) ; consulté le 2 février 2021). Page Version ID: 991502771.
