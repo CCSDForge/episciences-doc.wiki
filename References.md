@@ -1,8 +1,7 @@
 ---
-bibliography: "./bib/episciences.bib"
+bibliography: "episciences.bib"
 biblio-style: "apalike"
 link-citations: true
-output: rmarkdown::github_document
 ---
 
 Références (en anglais et en français)
