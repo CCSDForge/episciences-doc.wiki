@@ -19,4 +19,4 @@ You'll find in this wiki several documents to help you understand and submit ove
 * our [guidelines](EpiSHS_Recommandation-pour-la-soumission-d'une-nouvelle-candidature) [TO-DO] for submitting your project (still in French) ;
 * a [list of Human Sciences overlay journals](EpiSHS_Liste-des-épirevues-SHS) [TO-DO].
 
-To learn more about overlay journls, here is a [selective bibliography][EpiSHS_Bibliography] to refer to.
+To learn more about overlay journals, here is a [selective bibliography](EpiSHS_Bibliography) to refer to.
