@@ -1,7 +1,7 @@
 Références (en anglais et en français)
 
 Sur les épirevues en général :
- <embed type="text/html" src="./bib/epirevues.html"> 
+ <embed type="text/html" src="./bib/epirevues.html" width="500" height="200"> 
 
 Sur épisciences :
 ---
