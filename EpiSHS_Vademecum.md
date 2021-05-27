@@ -1,4 +1,4 @@
-<h1><center>Vade-mecum</center></h1>
+<center><h1>Vade-mecum</h1></center>
 
 Ce vademecum a pour but de clarifier les attentes du comité ÉpiSHS vis-à-vis des revues qui souhaitent déposer une candidature. Il reprend les éléments du formulaire de candidature (dont voici le [lien de téléchargement](http://doc.episciences.org/wp-content/uploads/sites/2/2018/11/Episciences_Formulaire_presentation_revue.docx)) en explicitant les attentes auxquelles correspondent les catégories qui s'y trouvent.
 
