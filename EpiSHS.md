@@ -9,6 +9,8 @@ Vous pouvez retrouver ici différents documents relatifs à la création d'épir
 * nos [recommandations](EpiSHS_Recommandation-pour-la-soumission-d'une-nouvelle-candidature) [TO-DO] pour renseigner le dossier de candidature pour votre projet d'épirevue ;
 * la [liste des épirevues en SHS](EpiSHS_Liste-des-épirevues-SHS) [TO-DO] existantes à ce jour.
 
+Pour en savoir plus sur ce que sont les épirevues, voici une [liste de liens](EpiSHS_Liste-de-liens) à consulter.
+
 ***
 Welcome on the [epiSSH-comittee](https://www.episciences.org/page/shs)'s wiki of [Episciences.org](https://www.episciences.org/) plateform!
 
