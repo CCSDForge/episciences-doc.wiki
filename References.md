@@ -1,16 +1,7 @@
----
-bibliography: "episciences.bib"
-biblio-style: "apalike"
-link-citations: true
----
-
 Références (en anglais et en français)
 
 Sur les épirevues en général :
----
-output: html_document
-bibliography: ./bib/epirevues.bib
----
+ <embed type="text/html" src="./bib/epirevues.html"> 
 
 Sur épisciences :
 ---
