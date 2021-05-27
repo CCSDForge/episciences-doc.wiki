@@ -8,7 +8,7 @@
     <category citation-format="author-date"/>
     <category field="psychology"/>
     <category field="generic-base"/>
-    <updated>2021-05-27T12:53:47+00:00</updated>
+    <updated>2021-05-27T13:04:13+00:00</updated>
     <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
   </info>
   <locale xml:lang="en">
@@ -572,7 +572,7 @@
   <macro name="title">
     <choose>
       <if type="post webpage" match="any">
-        <text variable="title" font-style="italic" font-weight="bold"/>
+        <text variable="title" font-style="italic"/>
       </if>
       <else-if variable="container-title" match="any">
         <text variable="title" font-weight="bold"/>
@@ -580,13 +580,13 @@
       <else>
         <choose>
           <if type="article-journal article-magazine article-newspaper post-weblog review review-book">
-            <text variable="title" font-style="italic" font-weight="bold"/>
+            <text variable="title" font-style="italic"/>
           </if>
           <else-if type="paper-conference">
             <choose>
               <if variable="collection-editor editor editorial-director" match="any">
                 <group delimiter=": " font-style="italic">
-                  <text variable="title" font-weight="bold"/>
+                  <text variable="title"/>
                   <choose>
                     <if is-numeric="volume" match="none">
                       <group delimiter=" ">
@@ -598,7 +598,7 @@
                 </group>
               </if>
               <else>
-                <text variable="title" font-style="italic" font-weight="bold"/>
+                <text variable="title" font-style="italic"/>
               </else>
             </choose>
           </else-if>
