@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./pictures/episciences.jpg" width="20%" height="20%">
+  <img src="./pictures/episciences.png" width="20%" height="20%">
 </p>
 
 Welcome to the wiki pages of the plateforme [Episciences.org](https://www.episciences.org/).
