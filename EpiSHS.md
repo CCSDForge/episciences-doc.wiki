@@ -6,7 +6,7 @@ Bienvenue sur le wiki du [comité épiSHS](https://www.episciences.org/page/shs)
 
 Vous pouvez retrouver ici différents documents relatifs à la création d'épirevues :
 * notre [appel à revue](EpiSHS_Appel-à-revue) permanent ;
-* nos [recommandations](EpiSHS_Recommandation-pour-la-soumission-d'une-nouvelle-candidature) [TO-DO] pour renseigner le dossier de candidature pour votre projet d'épirevue ;
+* nos [recommandations](EpiSHS_Vademecum) pour renseigner le dossier de candidature pour votre projet d'épirevue ;
 * la [liste des épirevues en SHS](EpiSHS_Liste-des-épirevues-SHS) [TO-DO] existantes à ce jour.
 
 Pour en savoir plus sur ce que sont les épirevues, voici une [bibliographie sélective](EpiSHS_Bibliographie) à consulter.
@@ -16,7 +16,7 @@ Welcome on the [epiSSH-comittee](https://www.episciences.org/page/shs)'s wiki of
 
 You'll find in this wiki several documents to help you understand and submit overlay journals :
 * our [call for journals](EpiSHS_Appel-à-revue), which is still in French ;
-* our [guidelines](EpiSHS_Recommandation-pour-la-soumission-d'une-nouvelle-candidature) [TO-DO] for submitting your project (still in French) ;
+* our [guidelines](EpiSHS_Vademecum) for submitting your project (still in French) ;
 * a [list of Human Sciences overlay journals](EpiSHS_Liste-des-épirevues-SHS) [TO-DO].
 
 To learn more about overlay journals, here is a [selective bibliography](EpiSHS_Bibliography) to refer to.
