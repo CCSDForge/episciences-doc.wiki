@@ -1,7 +1,7 @@
 Références (en anglais et en français)
 
 Sur les épirevues en général :
-<iframe src="./bib/epirevues.html" seamless></iframe>
+<object type="text/html" data="./bib/epirevues.html"></object>
 
 
 Sur épisciences :
