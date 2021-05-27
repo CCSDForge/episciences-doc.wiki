@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <style xmlns="http://purl.org/net/xbiblio/csl" class="in-text" version="1.0" demote-non-dropping-particle="never" page-range-format="expanded">
   <!-- This style was edited with the Visual CSL Editor (https://editor.citationstyles.org/visualEditor/) -->
   <info>
@@ -8,7 +8,7 @@
     <category citation-format="author-date"/>
     <category field="psychology"/>
     <category field="generic-base"/>
-    <updated>2021-05-27T13:04:13+00:00</updated>
+    <updated>2021-05-27T13:26:24+00:00</updated>
     <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
   </info>
   <locale xml:lang="en">
@@ -313,7 +313,7 @@
   </locale>
   <macro name="author-bib">
     <names variable="composer" delimiter=", ">
-      <name font-variant="small-caps" font-weight="normal" and="symbol" delimiter-precedes-last="always" initialize-with=". " name-as-sort-order="all"/>
+      <name font-variant="small-caps" and="symbol" delimiter-precedes-last="always" initialize-with=". " name-as-sort-order="all"/>
       <substitute>
         <names variable="author"/>
         <names variable="illustrator"/>
@@ -572,7 +572,7 @@
   <macro name="title">
     <choose>
       <if type="post webpage" match="any">
-        <text variable="title" font-style="italic"/>
+        <text variable="title" font-style="italic" font-weight="bold"/>
       </if>
       <else-if variable="container-title" match="any">
         <text variable="title" font-weight="bold"/>
@@ -580,7 +580,7 @@
       <else>
         <choose>
           <if type="article-journal article-magazine article-newspaper post-weblog review review-book">
-            <text variable="title" font-style="italic"/>
+            <text variable="title" font-style="italic" font-weight="bold"/>
           </if>
           <else-if type="paper-conference">
             <choose>
@@ -598,7 +598,7 @@
                 </group>
               </if>
               <else>
-                <text variable="title" font-style="italic"/>
+                <text variable="title" font-style="italic" font-weight="bold"/>
               </else>
             </choose>
           </else-if>
@@ -627,10 +627,10 @@
       <else-if type="bill">
         <choose>
           <if variable="number container-title" match="none">
-            <text variable="title" form="short" font-style="italic" text-case="title"/>
+            <text variable="title" form="short" font-style="italic" text-case="title" font-weight="bold"/>
           </if>
           <else-if variable="title">
-            <text variable="title" form="short" text-case="title"/>
+            <text variable="title" form="short" text-case="title" font-weight="bold"/>
           </else-if>
           <else>
             <group delimiter=" ">
@@ -648,19 +648,19 @@
         </choose>
       </else-if>
       <else-if type="legal_case" match="any">
-        <text variable="title" font-style="italic"/>
+        <text variable="title" font-style="italic" font-weight="bold"/>
       </else-if>
       <else-if type="legislation treaty" match="any">
-        <text variable="title" form="short" text-case="title"/>
+        <text variable="title" form="short" text-case="title" font-weight="bold"/>
       </else-if>
       <else-if type="post webpage" match="any">
-        <text variable="title" form="short" font-style="italic" text-case="title"/>
+        <text variable="title" form="short" font-style="italic" text-case="title" font-weight="bold"/>
       </else-if>
       <else-if variable="container-title" match="any">
-        <text variable="title" form="short" quotes="true" text-case="title"/>
+        <text variable="title" form="short" quotes="true" text-case="title" font-weight="bold"/>
       </else-if>
       <else>
-        <text variable="title" form="short" font-style="italic" text-case="title"/>
+        <text variable="title" form="short" font-style="italic" text-case="title" font-weight="bold"/>
       </else>
     </choose>
   </macro>
@@ -1234,7 +1234,7 @@
         <text variable="reviewed-title" font-style="italic"/>
       </if>
       <else>
-        <text variable="title" font-style="italic"/>
+        <text variable="title" font-style="italic" font-weight="bold"/>
       </else>
     </choose>
   </macro>
@@ -1244,7 +1244,7 @@
         <text variable="reviewed-title" form="short" font-style="italic" text-case="title"/>
       </if>
       <else>
-        <text variable="title" form="short" font-style="italic" text-case="title"/>
+        <text variable="title" form="short" font-style="italic" text-case="title" font-weight="bold"/>
       </else>
     </choose>
   </macro>
@@ -1520,7 +1520,7 @@
           <group delimiter=", ">
             <choose>
               <if variable="number container-title" match="none">
-                <text variable="title" font-style="italic"/>
+                <text variable="title" font-style="italic" font-weight="bold"/>
               </if>
               <else>
                 <text variable="title"/>
@@ -1561,7 +1561,7 @@
       </else-if>
       <else-if type="treaty">
         <group delimiter=", ">
-          <text variable="title" text-case="title"/>
+          <text variable="title" text-case="title" font-weight="bold"/>
           <names variable="author">
             <name initialize-with="." form="short" delimiter="-"/>
           </names>

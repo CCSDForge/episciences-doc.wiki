@@ -3,17 +3,15 @@ style="line-height: 2; margin-left: 2em; text-indent:-2em;">
 
 <div class="csl-entry">
 
-**<span class="smallcaps">Berthaud, C.</span>**, **<span
-class="smallcaps">Capelli, L.</span>**, **<span
-class="smallcaps">Gustedt, J.</span>**, **<span
-class="smallcaps">Kirchner, C.</span>**, **<span
-class="smallcaps">Loiseau, K.</span>**, **<span
-class="smallcaps">Magron, A.</span>**, **<span class="smallcaps">Medves,
-M.</span>**, **<span class="smallcaps">Monteil, A.</span>**, **<span
-class="smallcaps">Rivrieux, G.</span>**, & **<span
-class="smallcaps">Romary, L.</span>** (2014). EPISCIENCES – An overlay
-publication platform. *Information Services & Use*, *34*(3‑4), 269‑277.
-<https://doi.org/10.3233/ISU-140749>
+<span class="smallcaps">Berthaud, C.</span>, <span
+class="smallcaps">Capelli, L.</span>, <span class="smallcaps">Gustedt,
+J.</span>, <span class="smallcaps">Kirchner, C.</span>, <span
+class="smallcaps">Loiseau, K.</span>, <span class="smallcaps">Magron,
+A.</span>, <span class="smallcaps">Medves, M.</span>, <span
+class="smallcaps">Monteil, A.</span>, <span class="smallcaps">Rivrieux,
+G.</span>, & <span class="smallcaps">Romary, L.</span> (2014).
+**EPISCIENCES – An overlay publication platform**. *Information Services
+& Use*, *34*(3‑4), 269‑277. <https://doi.org/10.3233/ISU-140749>
 
 </div>
 
@@ -22,7 +20,7 @@ title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzoter
 
 <div class="csl-entry">
 
-*Epi-revues \| CCSD*. (s. d.). Consulté 27 mai 2021, à l’adresse
+***Epi-revues \| CCSD***. (s. d.). Consulté 27 mai 2021, à l’adresse
 <https://www.ccsd.cnrs.fr/epi-revues/>
 
 </div>
@@ -32,8 +30,8 @@ title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzoter
 
 <div class="csl-entry">
 
-*Episciences : de quoi s’agit-il ? \| CCSD*. (s. d.). Consulté 27 mai
-2021, à l’adresse
+***Episciences : de quoi s’agit-il ? \| CCSD***. (s. d.). Consulté 27
+mai 2021, à l’adresse
 <https://www.ccsd.cnrs.fr/2013/01/episciences-de-quoi-sagit-il/>
 
 </div>
@@ -43,8 +41,8 @@ title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzoter
 
 <div class="csl-entry">
 
-**<span class="smallcaps">Tournoy, R.</span>** (2019). *Episciences: a
-model of overlay journals*. <https://doi.org/10.5281/ZENODO.3229812>
+<span class="smallcaps">Tournoy, R.</span> (2019). ***Episciences: a
+model of overlay journals***. <https://doi.org/10.5281/ZENODO.3229812>
 
 </div>
 
