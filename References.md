@@ -1,6 +1,6 @@
-#Références (en anglais et en français)
+# Références (en anglais et en français)
 
-##Sur les épirevues en général :
+## Sur les épirevues en général :
 <div class="csl-bib-body" style="line-height: 1.35; margin-left: 2em; text-indent:-2em;">
   <div class="csl-entry" style="margin-bottom: 1em;"><span style="font-variant:small-caps;">Brown</span> J., «&nbsp;An introduction to overlay journals&nbsp;», 2010.</div>
   <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=An%20introduction%20to%20overlay%20journals&amp;rft.aufirst=J.&amp;rft.aulast=Brown&amp;rft.au=J.%20Brown&amp;rft.date=2010"></span>
@@ -11,7 +11,7 @@
 </div>
 
 
-##Sur épisciences :
+## Sur épisciences :
 <div class="csl-bib-body" style="line-height: 1.35; margin-left: 2em; text-indent:-2em;">
   <div class="csl-entry" style="margin-bottom: 1em;"><span style="font-variant:small-caps;">Berthaud</span> Christine, Laurent <span style="font-variant:small-caps;">Capelli</span>, Jens <span style="font-variant:small-caps;">Gustedt</span>, Claude <span style="font-variant:small-caps;">Kirchner</span>, Kevin <span style="font-variant:small-caps;">Loiseau</span>, Agnès <span style="font-variant:small-caps;">Magron</span>, Maud <span style="font-variant:small-caps;">Medves</span>, Alain <span style="font-variant:small-caps;">Monteil</span>, Gaëlle <span style="font-variant:small-caps;">Rivrieux</span> et Laurent <span style="font-variant:small-caps;">Romary</span>, «&nbsp;EPISCIENCES – An overlay publication platform&nbsp;», <i>Information Services &amp; Use</i>, vol.&nbsp;34, n<sup>o</sup>&nbsp;3-4, 18 décembre 2014, p.&nbsp;269-277.</div>
   <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.3233%2FISU-140749&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=EPISCIENCES%20%E2%80%93%20An%20overlay%20publication%20platform&amp;rft.jtitle=Information%20Services%20%26%20Use&amp;rft.stitle=ISU&amp;rft.volume=34&amp;rft.issue=3-4&amp;rft.aufirst=Christine&amp;rft.aulast=Berthaud&amp;rft.au=Christine%20Berthaud&amp;rft.au=Laurent%20Capelli&amp;rft.au=Jens%20Gustedt&amp;rft.au=Claude%20Kirchner&amp;rft.au=Kevin%20Loiseau&amp;rft.au=Agn%C3%A8s%20Magron&amp;rft.au=Maud%20Medves&amp;rft.au=Alain%20Monteil&amp;rft.au=Ga%C3%ABlle%20Rivrieux&amp;rft.au=Laurent%20Romary&amp;rft.date=2014-12-18&amp;rft.pages=269-277&amp;rft.spage=269&amp;rft.epage=277&amp;rft.issn=18758789%2C%2001675265"></span>
@@ -24,7 +24,7 @@
 </div>
 
 
-##Sur les archives ouvertes :
+## Sur les archives ouvertes :
 <div class="csl-bib-body" style="line-height: 1.35; margin-left: 2em; text-indent:-2em;">
   <div class="csl-entry" style="margin-bottom: 1em;"><span style="font-variant:small-caps;">Harris</span> Emma et Pelle <span style="font-variant:small-caps;">Issakson</span>, «&nbsp;Infographic: How to use Open Access repositories&nbsp;», Zenodo, 20 octobre 2019 (DOI&nbsp;: <a href="https://doi.org/10.5281/ZENODO.3666627">10.5281/ZENODO.3666627</a>&nbsp; consulté le 27 mai 2021).</div>
   <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.5281%2FZENODO.3666627&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=Infographic%3A%20How%20to%20use%20Open%20Access%20repositories&amp;rft.aufirst=Emma&amp;rft.aulast=Harris&amp;rft.au=Emma%20Harris&amp;rft.au=Pelle%20Issakson&amp;rft.date=2019-10-20&amp;rft.language=en"></span>
@@ -38,7 +38,7 @@
   <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Adc&amp;rft.type=webpage&amp;rft.title=Types%20d'archives%20ouvertes%20-%20Conna%C3%AEtre%20les%20Archives%20Ouvertes%20-%20FORMADOCT%20at%20Doctorat%20Bretagne%20Loire&amp;rft.identifier=https%3A%2F%2Fformadoct.doctorat-bretagneloire.fr%2Fc.php%3Fg%3D491583%26p%3D3362346"></span>
 </div>
 
-##Sur les "data papers" :
+## Sur les "data papers" :
 <div class="csl-bib-body" style="line-height: 1.35; margin-left: 2em; text-indent:-2em;">
   <div class="csl-entry" style="margin-bottom: 1em;"><span style="font-variant:small-caps;">Dedieu</span> Laurence, <i>Rédiger et publier un data paper dans une revue scientifique</i>, CIRAD, sans date.</div>
   <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=report&amp;rft.btitle=R%C3%A9diger%20et%20publier%20un%20data%20paper%20dans%20une%20revue%20scientifique&amp;rft.aufirst=Laurence&amp;rft.aulast=Dedieu&amp;rft.au=Laurence%20Dedieu"></span>
