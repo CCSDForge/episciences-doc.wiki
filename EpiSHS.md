@@ -5,7 +5,7 @@
 Bienvenue sur le wiki du [comité épiSHS](https://www.episciences.org/page/shs) de la plateforme [Épisciences.org](https://www.episciences.org/) ! 
 
 Pour en savoir plus sur ce que sont les épirevues, voici : 
-* une [courte présentation](EPSHS_Qu'est-ce-que-c'est-une-épirevue-?) du processus de publication d'un article dans une épirevue ;
+* une [courte présentation](EpiSHS_Qu'est-ce-qu'une-épirevue-%3F?) du processus de publication d'un article dans une épirevue ;
 * une [bibliographie sélective](EpiSHS_Bibliographie) à consulter.
 
 Vous trouverez ensuite ici différents documents relatifs à la création d'épirevues :
