@@ -4,12 +4,16 @@
 
 Bienvenue sur le wiki du [comité épiSHS](https://www.episciences.org/page/shs) de la plateforme [Épisciences.org](https://www.episciences.org/) ! 
 
-Vous pouvez retrouver ici différents documents relatifs à la création d'épirevues :
+Pour en savoir plus sur ce que sont les épirevues, voici : 
+* une [courte présentation](EPSHS_Qu'est-ce-que-c'est-une-épirevue-?) du processus de publication d'un article dans une épirevue ;
+* une [bibliographie sélective](EpiSHS_Bibliographie) à consulter.
+
+Vous trouverez ensuite ici différents documents relatifs à la création d'épirevues :
 * notre [appel à revue](EpiSHS_Appel-à-revue) permanent ;
 * nos [recommandations](EpiSHS_Vademecum) pour renseigner le dossier de candidature pour votre projet d'épirevue ;
 * la [liste des épirevues en SHS](EpiSHS_Liste-des-épirevues-SHS) [TO-DO] existantes à ce jour.
 
-Pour en savoir plus sur ce que sont les épirevues, voici une [bibliographie sélective](EpiSHS_Bibliographie) à consulter.
+
 
 ***
 Welcome on the [epiSSH-comittee](https://www.episciences.org/page/shs)'s wiki of [Episciences.org](https://www.episciences.org/) plateform!
