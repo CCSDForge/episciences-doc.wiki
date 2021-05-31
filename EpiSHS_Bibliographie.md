@@ -1,5 +1,3 @@
-# Références (en anglais et en français)
-
 ## Sur les épirevues en général :
 <div class="csl-bib-body"
 style="line-height: 2; margin-left: 2em; text-indent:-2em;">
