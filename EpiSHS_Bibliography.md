@@ -84,22 +84,7 @@ title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzoter
 <span class="Z3988"
 title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Adc&amp;rft.type=encyclopediaArticle&amp;rft.title=Open-access%20repository&amp;rft.rights=Creative%20Commons%20Attribution-ShareAlike%20License&amp;rft.description=An%20open-access%20repository%20or%20open%20archive%20is%20a%20digital%20platform%20that%20holds%20research%20output%20and%20provides%20free%2C%20immediate%20and%20permanent%20access%20to%20research%20results%20for%20anyone%20to%20use%2C%20download%20and%20distribute.%20To%20facilitate%20open%20access%20such%20repositories%20must%20be%20interoperable%20according%20to%20the%20Open%20Archives%20Initiative%20Protocol%20for%20Metadata%20Harvesting%20(OAI-PMH).%20Search%20engines%20harvest%20the%20content%20of%20open%20access%20repositories%2C%20constructing%20a%20database%20of%20worldwide%2C%20free%20of%20charge%20available%20research.Open-access%20repositories%2C%20such%20as%20an%20institutional%20repository%20or%20disciplinary%20repository%2C%20provide%20free%20access%20to%20research%20for%20users%20outside%20the%20institutional%20community%20and%20are%20one%20of%20the%20recommended%20ways%20to%20achieve%20the%20open%20access%20vision%20described%20in%20the%20Budapest%20Open%20Access%20Initiative%20definition%20of%20open%20access.%20This%20is%20sometimes%20referred%20to%20as%20the%20self-archiving%20or%20%22green%22%20route%20to%20open%20access.&amp;rft.identifier=https%3A%2F%2Fen.wikipedia.org%2Fw%2Findex.php%3Ftitle%3DOpen-access_repository%26oldid%3D997588661&amp;rft.date=2021-01-01&amp;rft.language=en"></span>
 
-<div class="csl-entry">
-
-***Types d’archives ouvertes - Connaître les Archives Ouvertes -
-FORMADOCT at Doctorat Bretagne Loire***. (s. d.). Consulté 27 mai 2021,
-à l’adresse
-<https://formadoct.doctorat-bretagneloire.fr/c.php?g=491583&p=3362346>
-
-</div>
-
-<span class="Z3988"
-title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Adc&amp;rft.type=webpage&amp;rft.title=Types%20d'archives%20ouvertes%20-%20Conna%C3%AEtre%20les%20Archives%20Ouvertes%20-%20FORMADOCT%20at%20Doctorat%20Bretagne%20Loire&amp;rft.identifier=https%3A%2F%2Fformadoct.doctorat-bretagneloire.fr%2Fc.php%3Fg%3D491583%26p%3D3362346"></span>
-
-</div>
-
-
-## Sur les "data papers" :
+## On "data papers":
 <div class="csl-bib-body"
 style="line-height: 2; margin-left: 2em; text-indent:-2em;">
 
