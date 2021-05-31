@@ -2,7 +2,7 @@
   <img src="./pictures/epishs.png" width="20%" height="20%">
 </p>
 
-[[pictures/flag-fr.png"]]Bienvenue sur le wiki du [comité épiSHS](https://www.episciences.org/page/shs) de la plateforme [Épisciences.org](https://www.episciences.org/) !
+[[pictures/flag-fr.png]]Bienvenue sur le wiki du [comité épiSHS](https://www.episciences.org/page/shs) de la plateforme [Épisciences.org](https://www.episciences.org/) !
 
 Pour en savoir plus sur ce que sont les épirevues, voici : 
 * une [courte présentation](EpiSHS_Qu'est-ce-qu'une-épirevue-%3F) de ce que sont les épirevues et leurs processus particuliers de publication ;
