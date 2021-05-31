@@ -13,7 +13,7 @@ Vous trouverez ensuite ici différents documents relatifs à la création d'épi
 * nos [recommandations](EpiSHS_Vademecum) pour renseigner le dossier de candidature pour votre projet d'épirevue ;
 * la [liste des épirevues en SHS](EpiSHS_Liste-des-épirevues-SHS) [TO-DO] existantes à ce jour.
 
-N'hésitez pas à nous contacter avant de déposer votre projet si vous avez la moindre question où le moindre doute ! [adresse de contact : TO-DO]
+N'hésitez pas à nous contacter avant de déposer votre projet si vous avez la moindre question où le moindre doute : [adresse de contact : TO-DO]
 
 
 ***
@@ -28,4 +28,4 @@ You'll find in this wiki several documents to help you understand and submit ove
 * our [guidelines](EpiSHS_Vademecum) for submitting your project (still in French);
 * a [list of Human Sciences overlay journals](EpiSHS_Liste-des-épirevues-SHS) [TO-DO].
 
-Please contact us before submitting your project if you have any questions or doubts! [contact address: TO-DO]
+Please contact us before submitting your project if you have any questions or doubts: [contact address: TO-DO]
