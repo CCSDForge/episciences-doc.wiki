@@ -27,7 +27,7 @@ Like the HAL preprint archive, the Episciences platform is hosted by the [CCSD](
 ### How to apply for an Episciences hosting of your journal.
 Applications from SSH journals are first submitted to the epiSHS steering committee which will evaluate the scholarly robustness of the editorial project.
 
-If you wish to submit a journal request, please download the application form [here](https://doc.episciences.org/ufaqs/comment-creer-une-epi-revue/) //link// and send it to: [contact@episciences.org](mailto:contact@episciences.org). If you have a journal project in an SSH field of research, please specify in your message that the application is addressed to the epiSHS committee. 
+If you wish to submit a journal request, please download the application form [here](https://doc.episciences.org/ufaqs/comment-creer-une-epi-revue/) and send it to: [contact@episciences.org](mailto:contact@episciences.org). If you have a journal project in an SSH field of research, please specify in your message that the application is addressed to the epiSHS committee. 
  
 **Eligibility:**
 * Any scholar, irrespective of their professional status, can submit an overlay journal project;
