@@ -24,7 +24,8 @@ This editorial selection can then be used to contribute to an online journal, a 
 
 Like the HAL preprint archive, the Episciences platform is hosted by the [CCSD](https://www.ccsd.cnrs.fr). Access to the platform’s services is free of charge and makes it possible to publish an Open Access journal devoid of publisher-related editorial costs. Once the journal’s application to the Episciences platform is approved, the journal’s editorial board is in charge of the entire editorial process (including reviewing, copyediting, and publication). The platform is merely a facilitating tool that accompanies each step of the process. The technical fluidity provided by the platform enables a smoother and quicker publication process.
    
-### How to apply for an Episciences hosting of your journal.
+### How to apply for an Episciences hosting of your journal
+
 Applications from SSH journals are first submitted to the epiSHS steering committee which will evaluate the scholarly robustness of the editorial project.
 
 If you wish to submit a journal request, please download the application form [here](https://doc.episciences.org/ufaqs/comment-creer-une-epi-revue/) and send it to: [contact@episciences.org](mailto:contact@episciences.org). If you have a journal project in an SSH field of research, please specify in your message that the application is addressed to the epiSHS committee. 
