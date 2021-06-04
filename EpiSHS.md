@@ -26,6 +26,6 @@ To learn more about epijournals, here is:
 You'll find in this wiki several documents to help you understand and submit overlay journals :
 * our permanent [call for journals](EpiSHS_Call-for-journals);
 * our [guidelines](EpiSHS_Vademecum) for submitting your project (still in French);
-* a [list of Human Sciences overlay journals](EpiSHS_Liste-des-épirevues-SHS) [TO-DO].
+* a [list of Human Sciences epijournals](EpiSHS_List-of-SSH-epijournals) [TO-DO].
 
 Please contact us before submitting your project if you have any questions or doubts: [contact address: TO-DO]
