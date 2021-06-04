@@ -13,7 +13,7 @@ Vous trouverez ensuite ici différents documents relatifs à la création d'épi
 * nos [recommandations](EpiSHS_Vademecum) pour renseigner le dossier de candidature pour votre projet d'épirevue ;
 * la [liste des épirevues en SHS](EpiSHS_Liste-des-épirevues-SHS) [TO-DO] existantes à ce jour.
 
-N'hésitez pas à nous contacter avant de déposer votre projet si vous avez la moindre question où le moindre doute : [contact@episciences.org](mailto:contact@episciences.org) en indiquant qu'il s'adresse au comité épiSHS.
+N'hésitez pas à nous contacter avant de déposer votre projet si vous avez la moindre question où le moindre doute : [contact@episciences.org](mailto:contact@episciences.org) en indiquant que votre message s'adresse au comité épiSHS.
 
 
 ***
@@ -28,4 +28,4 @@ You will find in this wiki several documents to help you understand and submit o
 * our [guidelines](EpiSHS_Vademecum) for submitting your project (still in French);
 * a [list of Human Sciences epijournals](EpiSHS_List-of-SSH-epijournals) [TO-DO].
 
-Please contact us before submitting your project if you have any questions or doubts: [contact@episciences.org](mailto:contact@episciences.org) indicating that it is intended for the epiSHS committee.
+Please contact us before submitting your project if you have any questions or doubts: [contact@episciences.org](mailto:contact@episciences.org) indicating that your email is intended for the epiSHS committee.
