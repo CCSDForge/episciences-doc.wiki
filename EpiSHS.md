@@ -13,7 +13,7 @@ Vous trouverez ensuite ici différents documents relatifs à la création d'épi
 * nos [recommandations](EpiSHS_Vademecum) pour renseigner le dossier de candidature pour votre projet d'épirevue ;
 * la [liste des épirevues en SHS](EpiSHS_Liste-des-épirevues-SHS) [TO-DO] existantes à ce jour.
 
-N'hésitez pas à nous contacter avant de déposer votre projet si vous avez la moindre question où le moindre doute : [adresse de contact : TO-DO]
+N'hésitez pas à nous contacter avant de déposer votre projet si vous avez la moindre question où le moindre doute : [contact@episciences.org](mailto:contact@episciences.org) en indiquant dans l'objet de votre message qu'il s'adresse au comité épiSHS.
 
 
 ***
