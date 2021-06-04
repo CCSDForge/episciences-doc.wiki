@@ -13,7 +13,7 @@ Vous trouverez ensuite ici différents documents relatifs à la création d'épi
 * nos [recommandations](EpiSHS_Vademecum) pour renseigner le dossier de candidature pour votre projet d'épirevue ;
 * la [liste des épirevues en SHS](EpiSHS_Liste-des-épirevues-SHS) [TO-DO] existantes à ce jour.
 
-N'hésitez pas à nous contacter avant de déposer votre projet si vous avez la moindre question où le moindre doute : [contact@episciences.org](mailto:contact@episciences.org) en indiquant dans l'objet de votre message qu'il s'adresse au comité épiSHS.
+N'hésitez pas à nous contacter avant de déposer votre projet si vous avez la moindre question où le moindre doute : [contact@episciences.org](mailto:contact@episciences.org) en indiquant qu'il s'adresse au comité épiSHS.
 
 
 ***
@@ -23,9 +23,9 @@ To learn more about epijournals, here is:
 * a [short presentation](EpiSHS_What's-an-epijournal%3F) of what are epijournals and their specific publishing processes;
 * a [selective bibliography](EpiSHS_Bibliography) on overlay journals to refer to.
 
-You'll find in this wiki several documents to help you understand and submit overlay journals :
+You will find in this wiki several documents to help you understand and submit overlay journals :
 * our permanent [call for journals](EpiSHS_Call-for-journals);
 * our [guidelines](EpiSHS_Vademecum) for submitting your project (still in French);
 * a [list of Human Sciences epijournals](EpiSHS_List-of-SSH-epijournals) [TO-DO].
 
-Please contact us before submitting your project if you have any questions or doubts: [contact address: TO-DO]
+Please contact us before submitting your project if you have any questions or doubts: [contact@episciences.org](mailto:contact@episciences.org) indicating that it is intended for the epiSHS committee.
