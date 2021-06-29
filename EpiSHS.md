@@ -19,11 +19,11 @@ N'hésitez pas à nous contacter avant de déposer votre projet si vous avez la 
 ***
 [[pictures/flag-en.png]]&nbsp;&nbsp;&nbsp;Welcome to the [epiSSH-comittee](https://www.episciences.org/page/shs)'s wiki of [Episciences.org](https://www.episciences.org/) platform!
 
-To know more about epijournals (Episciences-based overlay journals): 
+For more information about epijournals (Episciences-based overlay journals): 
 * a [short presentation](EpiSHS_What's-an-epijournal%3F) of what epijournals are and their specific publishing processes;
 * a [selective bibliography](EpiSHS_Bibliography) on overlay journals.
 
-You will find in this wiki several documents to help you understand and submit overlay journals :
+In this wiki, you can find the following:
 * our permanent [call for journals](EpiSHS_Call-for-journals);
 * our [guidelines](EpiSHS_Vademecum) for submitting your project (still in French);
 * a [list of Human Sciences epijournals](EpiSHS_List-of-SSH-epijournals) [TO-DO].
