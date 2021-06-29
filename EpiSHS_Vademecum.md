@@ -119,4 +119,4 @@ Veuillez indiquer si vous disposez de moyens éditoriaux particuliers (éditeurs
 
 ### Migration
 
-Veuillez indiquer ici si vous avez des besoins en terme de migration de données à formuler auprès d'Épisciences. Soyez le plus précis.e possible sur les formats, calendriers, besoins techniques.
+Veuillez indiquer ici si vous avez des besoins en termes de migration de données à formuler auprès d'Épisciences. Soyez le/la plus précis.e possible sur les formats, calendriers, besoins techniques.
