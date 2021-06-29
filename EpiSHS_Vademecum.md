@@ -71,11 +71,12 @@ Rappel : la relecture en double aveugle n'est pas compatible avec le modèle d'�
 Si la revue n'est pas une création, veuillez indiquer à quelle date elle a été créée, et, le cas échéant, si elle portait un autre nom.
 
 Dans le cadre d'une reprise de revue après cessation d'activité, veuillez aussi préciser la date de création initiale et le nom de la revue.
+
 ### Nombre d'articles par an
 
 Dans le cas d'une revue déjà existante, veuillez indiquer, sur au moins cinq ans (davantage si la revue est plus ancienne et que vous le souhaitez), le nombre d'articles parus en moyenne par an. En cas de disparités importantes entre les différentes années de publication, vous pouvez également revenir sur les raisons de ces disparités.
 
-Dans le cadre d'une création de revue (ou dans le cas où la revue a moins de cinq ans), présentez la projection envisagée sur cinq ans à la fois en termes de nombres d'articles et de nombres de numéros, en précisant les modalités de constitution des numéros (thèmes, calendrier).
+Dans le cadre d'une création de revue (ou dans le cas où la revue a moins de cinq ans), présentez la projection envisagée sur cinq ans à la fois en termes de nombre d'articles et de nombre de numéros, en précisant les modalités de constitution des numéros (thèmes, calendrier).
 
 ### Déjà en ligne
 
