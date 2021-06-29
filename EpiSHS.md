@@ -9,7 +9,7 @@ Pour en savoir plus sur ce que sont les épirevues, voici :
 * une [bibliographie sélective](EpiSHS_Bibliographie) à consulter.
 
 Vous trouverez ensuite ici différents documents relatifs à la création d'épirevues :
-* notre [appel à revue](EpiSHS_Appel-à-revue) permanent ;
+* notre [appel à revues](EpiSHS_Appel-à-revue) permanent ;
 * nos [recommandations](EpiSHS_Vademecum) pour renseigner le dossier de candidature pour votre projet d'épirevue ;
 * la [liste des épirevues en SHS](EpiSHS_Liste-des-épirevues-SHS) existantes à ce jour.
 
