@@ -25,7 +25,7 @@ For more information about epijournals (Episciences-based overlay journals):
 
 In this wiki, you can find the following:
 * our permanent [call for journals](EpiSHS_Call-for-journals);
-* our [guidelines](EpiSHS_Vademecum) for submitting your journal project (still in French);
+* our [guidelines](EpiSHS_Vademecum_EN) for submitting your journal project (still in French);
 * a [list of Human Sciences epijournals](EpiSHS_List-of-SSH-epijournals).
 
 Please contact us before submitting your project if you have any questions or doubts: [contact@episciences.org](mailto:contact@episciences.org) indicating that your email is intended for the epiSHS committee.
