@@ -1,8 +1,8 @@
 <center><h1>Vade-mecum</h1></center>
 
-These guidelines aim at clarifying the expectations of the EpiSHS committee for those who wish to apply for an overlay journal hosted on episciences. They follow and explain the information required in the application form, item by item (download the application form [here](https://doc.episciences.org/ufaqs/how-to-create-an-overlay-journal/)).
+These guidelines aim at clarifying the expectations of the epiSHS committee for those who wish to apply for an overlay journal hosted on Episciences. They follow and explain the information required in the application form, item by item (download the application form [here](https://doc.episciences.org/ufaqs/how-to-create-an-overlay-journal/)).
 
-We advise you to begin with a tour of the [episciences web page](https://doc.episciences.org/en/welcome/) for general information.
+We advise you to begin with a tour of the [Episciences web page](https://doc.episciences.org/en/welcome/) for general information.
 
 Should you have pending questions, for instance on the editorial options offered by the platform, you can contact the epiSHS committee ahead of your application (e-mail: epishs@inria.fr).
 
@@ -35,7 +35,7 @@ Please state clearly in which languages articles can be submitted. In the case o
 
 The contacts are those in charge of the journal. There can be several contact people for one journal.
 
-Please care for precision in the contact details (email, institutional address, etc.). Also, specify in case of multiple contact who will be the reference person in the communication with episciences and the epiSHS committee: this is the one person with whom we will exchange emails.
+Please care for precision in the contact details (email, institutional address, etc.). Also, specify in case of multiple contact who will be the reference person in the communication with Episciences and the epiSHS committee: this is the one person with whom we will exchange emails.
 
 ### ISSN
 
@@ -61,7 +61,7 @@ Mention here your target audience : Is the journal aimed at professionals, stud
 ### What type of peer reviewing do you wish to use?
 
 Describe precisely the type of reviewing you want to conduct. The two options offered are single blind or open peer review.
-We remind you that double blind is not an option in EpiSHS, since overlay journals review directly the preprint uploaded by their author on a publication repository (see [here](https://www.coar-repositories.org/) for open access repositories) before its submission to the journal.
+We remind you that double blind is not an option in epiSHS, since overlay journals review directly the preprint uploaded by their author on a publication repository (see [here](https://www.coar-repositories.org/) for open access repositories) before its submission to the journal.
 
 # 2. Journal History (if applicable)
 
@@ -81,10 +81,10 @@ In the case of a journal creation (or if the journal exists for less than five y
 In the case of an existing journal, indicate here the number of articles already published. If they are published in volumes, mention the references (DOI, etc.).
 
 ### Recovery of existing data
-In the case of a journal that already exists, do you wish your journal archive to be imported to episciences and if so, how do you envision this transfer from a technical point of view?
+In the case of a journal that already exists, do you wish your journal archive to be imported to Episciences and if so, how do you envision this transfer from a technical point of view?
 
 ### Do you plan to change the peer reviewing process?
-In the case of a journal that already exists, if you consider changing the initial peer reviewing process (typically, if you are using double blind peer review and need to give it up because it is not compatible with episciences), describe the new peer review process you envision as precisely as possible.
+In the case of a journal that already exists, if you consider changing the initial peer reviewing process (typically, if you are using double blind peer review and need to give it up because it is not compatible with Episciences), describe the new peer review process you envision as precisely as possible.
 
 ### Is the journal linked to a publisher?
 If the journal is bound to a specific publishing house, explain in which manner: what kind of contract is binding the journal, for how much time, what are the Open Access specifications, etc.
@@ -93,7 +93,7 @@ If the journal is bound to a specific publishing house, explain in which manner:
 
 ### Presentation
 
-In this section, present as precisely as possible the reasons why you apply for a journal hosting on episciences. Why do you favor Open Access, and particularly Green Open Access? How do you envision editorial work in the context of an overlay journal? Why do you favor episciences as a platform for your journal?
+In this section, present as precisely as possible the reasons why you apply for a journal hosting on Episciences. Why do you favor Open Access, and particularly Green Open Access? How do you envision editorial work in the context of an overlay journal? Why do you favor Episciences as a platform for your journal?
 
 ### Do the members of the journal already use an open repository?
 Specify here the open access repository that you would like to recommend to the authors who will submit articles to your journal, as well as the repositories you consider working with more generally.
@@ -102,7 +102,7 @@ Specify here the open access repository that you would like to recommend to the 
 
 ### Services expected by the journal
 
-Explain in this section what you are expecting from episciences in the middle run (e.g. in the next five years). Be specific about the practical services you think episciences can provide for you.
+Explain in this section what you are expecting from Episciences in the middle run (e.g. in the next five years). Be specific about the practical services you think Episciences can provide for you.
 
 ### Tasks supported by the editorial board
 
@@ -112,4 +112,4 @@ This section adds complementary information to the one listed under “General I
 Indicate here if editorial means such as copyeditor, assistant managing editor, or any other personnel whose work time can be allotted to the journal, are available to your journal. We expect information about the editorial support you can provide and its evolution in the next five years.
 
 ### Expected service for the support and assistance to migration
-Explain here if you need support from episciences in terms of data migration. Specify formats, deadlines, technical requirements.
+Explain here if you need support from Episciences in terms of data migration. Specify formats, deadlines, technical requirements.
