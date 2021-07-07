@@ -63,7 +63,7 @@ Veuillez indiquer ici le type de lectorat visé : s'agit-il de professionnel.les
 
 Veuillez être ici très précis.e sur le type de relecture envisagé. Comme indiqué dans le formulaire : relecture en simple aveugle (single blind review) ou évaluation ouverte (open peer review).
 
-Rappel : la relecture en double aveugle n'est pas compatible avec le modèle d'Épisciences qui nécessite que l'article soumis soit déposé en texte intégral dans une archive ouverte en amont de sa soumission à la revue.
+Rappel : la relecture en double aveugle n'est pas compatible avec le modèle d'Épisciences qui nécessite que l'article soumis soit déposé en texte intégral dans une archive ouverte (pour les archives ouvertes, [voir ici](https://www.coar-repositories.org/)) en amont de sa soumission à la revue.
 
 # 2. Historique
 ### Antériorité
