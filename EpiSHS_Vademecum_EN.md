@@ -1,8 +1,8 @@
 <center><h1>Vade-mecum</h1></center>
 
-These guidelines aim at clarifying the expectations of the EpiSHS committee for those who wish to apply for an overlay journal hosted on episciences. They follow and explain the information required in the application form, item by item (download the application form here).
+These guidelines aim at clarifying the expectations of the EpiSHS committee for those who wish to apply for an overlay journal hosted on episciences. They follow and explain the information required in the application form, item by item (download the application form [here](https://doc.episciences.org/ufaqs/how-to-create-an-overlay-journal/)).
 
-We advise you to begin with a tour of the episciences web page for general information.
+We advise you to begin with a tour of the [episciences web page](https://doc.episciences.org/en/welcome/) for general information.
 
 Should you have pending questions, for instance on the editorial options offered by the platform, you can contact the epiSHS committee ahead of your application (e-mail: epishs@inria.fr).
 
@@ -61,7 +61,7 @@ Mention here your target audience : Is the journal aimed at professionals, stud
 ### What type of peer reviewing do you wish to use?
 
 Describe precisely the type of reviewing you want to conduct. The two options offered are single blind or open peer review.
-We remind you that double blind is not an option in EpiSHS, since overlay journals review directly the preprint uploaded by their author on a publication repository (see here for open access repositories) before its submission to the journal.
+We remind you that double blind is not an option in EpiSHS, since overlay journals review directly the preprint uploaded by their author on a publication repository (see [here](https://www.coar-repositories.org/) for open access repositories) before its submission to the journal.
 
 # 2. Journal History (if applicable)
 
