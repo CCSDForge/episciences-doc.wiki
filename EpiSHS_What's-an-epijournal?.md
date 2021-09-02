@@ -1,4 +1,4 @@
-An overlay journal is a journal in its own right, with an editorial and publishing process of its own that relies on an Open Access reviewing and publishing platform, e.g. the Episciences platform. What makes the originality of the overlay format is mostly how it entails** a new model for scholarly publication** based on **peer reviewing** and **Open Access**.
+An overlay journal is a journal in its own right, with an editorial and publishing process of its own that relies on an Open Access reviewing and publishing platform, e.g. the Episciences platform. What makes the originality of the overlay format is mostly how it entails **a new model for scholarly publication** based on **peer reviewing** and **Open Access**.
 
 In overlay journals, the reviewing and publishing process is based from its onset on Open Access preprint repositories such as [HAL](https://hal.archives-ouvertes.fr/) or [ArXiv](https://arxiv.org/). The process works as follows: 
 1. In order to be proposed for publication in an overlay journal, the paper must first be uploaded as a preprint on an open repository, and then submitted (with its preprint URL) to the overlay journal’s editorial board;
