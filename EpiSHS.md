@@ -20,7 +20,7 @@ N'hésitez pas à nous contacter avant de déposer votre projet si vous avez la 
 [[pictures/flag-en.png]]&nbsp;&nbsp;&nbsp;Welcome to the [epiSSH-comittee](https://www.episciences.org/page/shs)'s wiki of [Episciences.org](https://www.episciences.org/) platform!
 
 For more information about epijournals (Episciences-based overlay journals): 
-* a [short presentation](EpiSHS_What's-an-epijournal%3F) of what epijournals are and their specific publishing processes  (still in French);
+* a [short presentation](EpiSHS_What's-an-epijournal%3F) of what epijournals are and their specific publishing processes;
 * a [selective bibliography](EpiSHS_Bibliography) on overlay journals.
 
 In this wiki, you can find the following:
