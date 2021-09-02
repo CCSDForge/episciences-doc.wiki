@@ -10,6 +10,6 @@ En résumé, ce processus permet de pré-publier un article sur un entrepôt ins
  
 Les temps de prise en main de l'article par le comité éditorial de l'épirevue et de ses secrétaires de rédaction étant réduits au minimum, **la diffusion des travaux s'en trouve par ailleurs simplifiée**, en pré-publication comme en publication.
  
-Chaque épirevue peut en outre choisir que les avis de relecture soient publiés (ou non) afin que le processus d'évaluation soit encore plus transparent.
+Chaque épirevue peut en outre choisir que les avis de relecture soient publiés (ou non) afin que le processus d'évaluation soit aussi transparent que possible.
 
 Au fil de l'expertise et de l'évaluation, **l'article reste évidemment la pleine et entière propriété de son autrice ou auteur**.
