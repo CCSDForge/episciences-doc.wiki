@@ -6,7 +6,7 @@ In overlay journals, the reviewing and publishing process is based from its onse
 3. Once the reviewers have submitted their reviews, the authors edit their preprints to a second version that takes into account the reviewers’ evaluations. This updated version is then copyedited (exactly like it would be copyedited in a normal journal) and officially accepted (or re-reviewed, depending on the reviewers’ recommendations – in this case, it would go through the reviewing-copyediting-cycle one more time);
 4. It is then validated by the editorial board and published – again, exactly like in a normal journal.
 
-This process makes it possible to publish a paper on a trusted repository as part of the journal publication process. It makes trust in open repositories one of its core values and engages them as part of the publication and scholarly recognition process.
+This process makes it possible to publish preprints and papers on a trusted repository as part of the journal publication process. It makes trust in open repositories one of its core values and engages them as part of the publication and scholarly recognition process.
 
 The Episciences platform reduces the time that is needed by the editorial board of the journal and its editorial manager to manage the reviewing and publication process. It hence **makes the dissemination of scholarly work much simpler**, both at preprint level and at journal article level.
 
