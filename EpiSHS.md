@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./pictures/epishs.png" width="20%" height="20%">
-</p>
-
 [[pictures/flag-fr.png]]&nbsp;&nbsp;&nbsp;Bienvenue sur le wiki du [comité épiSHS](https://www.episciences.org/page/shs) de la plateforme [Épisciences.org](https://www.episciences.org/) !
 
 Pour en savoir plus sur ce que sont les épirevues, voici : 
