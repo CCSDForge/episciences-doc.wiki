@@ -1,4 +1,4 @@
-[[pictures/flag-fr.png]]&nbsp;&nbsp;&nbsp;Bienvenue sur le wiki du [comité épiSHS](https://www.episciences.org/page/shs) de la plateforme [Épisciences.org](https://www.episciences.org/) !
+[[pictures/flag-fr.png]]&nbsp;&nbsp;&nbsp;Bienvenue sur le wiki du [comité épiSHS](https://www.episciences.org/page/shs) de la plateforme [Episciences](https://www.episciences.org/) !
 
 Pour en savoir plus sur ce que sont les épirevues, voici : 
 * une [courte présentation](EpiSHS_Qu'est-ce-qu'une-épirevue-%3F) de ce que sont les épirevues et leurs processus particuliers de publication ;
@@ -13,7 +13,7 @@ N'hésitez pas à nous contacter avant de déposer votre projet si vous avez la 
 
 
 ***
-[[pictures/flag-en.png]]&nbsp;&nbsp;&nbsp;Welcome to the [epiSSH-comittee](https://www.episciences.org/page/shs)'s wiki of [Episciences.org](https://www.episciences.org/) platform!
+[[pictures/flag-en.png]]&nbsp;&nbsp;&nbsp;Welcome to the [epiSSH-comittee](https://www.episciences.org/page/shs)'s wiki of [Episciences](https://www.episciences.org/) platform!
 
 For more information about epijournals (Episciences-based overlay journals): 
 * a [short presentation](EpiSHS_What's-an-epijournal%3F) of what epijournals are and their specific publishing processes;
