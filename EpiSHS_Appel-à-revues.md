@@ -15,10 +15,6 @@ Cette sélection peut ensuite alimenter une revue en ligne ou servir de base à 
    
 ### Pourquoi héberger une revue sur Episciences ?
 
-<p align="center">
-  <img src="./pictures/ccsd.png">
-</p>
-
 Episciences est une plateforme hébergée, comme HAL, par le [CCSD](https://www.ccsd.cnrs.fr). L'accès à la plateforme ne coûte rien et permet de publier une revue en Open Access sans frais de publications liés à un éditeur. Une fois la revue acceptée sur Episciences, les processus d’évaluation, de révision, de publication sont complètement entre les mains du comité éditorial de chaque revue, la plateforme ne venant qu'en support technique à la sélection et à la publication. La plateforme apporte ainsi une fluidité technique qui permet un processus de publication plus  simple et plus rapide.
    
 ### Comment candidater à un hébergement sur Episciences ?
